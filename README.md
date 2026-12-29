@@ -4,6 +4,10 @@
 
 [Modelos GLB](peixes/modelos/) · [Editáveis Blender](peixes/blender/) · [Texturas](peixes/texturas/) · [Créditos](peixes/CREDITOS.md) · [Licenças](peixes/LICENSING.md)
 
+[![Peixes de Garuva — abrir trailer](trailer/capa.jpg)](https://raw.githubusercontent.com/jnferretti/garuva-fish-3d/main/trailer/peixes.mp4)
+
+**[▶ Trailer · 21 s · Full HD](https://raw.githubusercontent.com/jnferretti/garuva-fish-3d/main/trailer/peixes.mp4)** · [Créditos do vídeo](trailer/CREDITOS.md)
+
 ![Perfis dos 21 peixes da coleção](peixes/colecao.jpg)
 
 ## Explorar

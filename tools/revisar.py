@@ -8,7 +8,7 @@ import tempfile
 
 root = Path(__file__).resolve().parents[1]
 allowed = re.compile(
-    r'(?:LICENSE|\.github/workflows/ci\.yml|README\.md|\.gitignore|index\.html|package(?:-lock)?\.json|tools/revisar\.py|'
+    r'(?:trailer/(?:peixes\.mp4|capa\.jpg|CREDITOS\.md)|LICENSE|\.github/workflows/ci\.yml|README\.md|\.gitignore|index\.html|package(?:-lock)?\.json|tools/revisar\.py|'
     r'peixes/(?:(?:CREDITOS|LICENCIAMENTO|LICENSING)\.md|LICENSE(?:-three\.txt)?|'
     r'colecao\.jpg|fontes\.sha256|mapas-aprovados\.json|(?:conferir_blender|verificar_mapas)\.py|'
     r'(?:cena|index|especies|guia|linha|materiais|umidade)\.js|(?:peixes|procedencia|qualidade)\.test\.mjs|'
@@ -41,6 +41,10 @@ with tempfile.TemporaryDirectory() as folder:
         # O certificado C2PA original contém o contato da autoridade emissora.
         for value in private.findall(data):
             tag=hashlib.sha256(value).hexdigest()[:16]
+            # Seis bytes no fluxo comprimido mdat, fora dos metadados.
+            if (name=='trailer/peixes.mp4' and tag=='0b05412a4f67cd1d'
+                    and hashlib.sha256(data).hexdigest()=='a3e059b5737ad5b6d00d532c61afbe9e5172da9733665ab4ee7b8897c701f356'):
+                continue
             if path.suffix=='.glb' and (re.fullmatch(rb'(.)\.\1.\1@(.).\2\.\2.\2',value) or tag in ('bb9316433d1de132','0d8d01720295a2e6')):
                 continue
             if path.suffix in ('.jpg','.blend','.glb') and tag in ('00c6039d1633f50b','890f2cac3b59bd60'):
