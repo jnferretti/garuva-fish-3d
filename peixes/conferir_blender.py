@@ -3,6 +3,9 @@
 import sys
 import json
 import struct
+import os
+# O Blender inclui o diretório pessoal na configuração de navegação salva.
+os.environ['HOME'] = '/'
 import bpy
 from pathlib import Path
 aqui = Path(__file__).resolve().parent

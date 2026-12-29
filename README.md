@@ -44,7 +44,7 @@ Os arquivos prontos dispensam geração. Para substituir os mapas e modelos, use
 ```sh
 node peixes/gerador/atlas.mjs
 node peixes/gerador/gerar.mjs
-HOME=/tmp/garuva-export python3 peixes/conferir_blender.py
+python3 peixes/conferir_blender.py
 python3 peixes/verificar_mapas.py
 npm test
 ```
