@@ -1,0 +1,17 @@
+{
+  "name": "garuva-fish-3d",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN peixes/LICENSING.md",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "test": "node --test peixes/*.test.mjs",
+    "build": "vite build --base=./ && node --input-type=module -e \"import {copyFileSync} from 'node:fs'; for(const file of ['LICENSE','LICENSE-three.txt','CREDITOS.md','LICENSING.md','LICENCIAMENTO.md'])copyFileSync('peixes/'+file,'dist/'+file)\""
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.5"
+  }
+}

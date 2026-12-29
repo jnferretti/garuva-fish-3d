@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peixes de Garuva</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08242d;color:#f1f7ef;font:16px/1.45 system-ui}main{width:min(1100px,94%);margin:auto;padding:4vh 0}
+header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}
+h1{font:normal clamp(28px,5vw,52px) Georgia;margin:6px 0}small{color:#a5ddcd;letter-spacing:.14em;text-transform:uppercase}
+select,button{font:inherit;background:#123945;color:inherit;border:1px solid #40707a;padding:8px 12px;border-radius:9px;cursor:pointer}
+canvas{display:block;width:100%;height:clamp(240px,52vh,610px);background:radial-gradient(ellipse at 45% 15%,#377481,#0c3946 76%);border-radius:18px;touch-action:none;cursor:grab;margin:18px 0}
+p{max-width:68ch;color:#d3ebeb}em{color:#a5ddcd}nav{border-top:1px solid #28515c;padding-top:16px}button[aria-pressed=true]{background:#afead5;color:#102d35}
+main a{color:#afead5}
+</style>
+<main>
+<header><div><small id="local"></small><h1></h1><em></em></div><select aria-label="Peixe"></select></header>
+<canvas aria-label="Peixe em 3D. Arraste para girar e use a roda para aproximar."></canvas>
+<footer><nav><select aria-label="Movimento"></select><select aria-label="Detalhe"><option>Detalhado</option><option>Intermediário</option><option>Distante</option></select><button>Pausar</button><button>Perfil</button></nav><small id="medidas"></small></footer>
+<p></p><nav id="lista"></nav>
+<p>Peixes de Garuva · © 2026 Garuva 3D · Modelos e textos próprios sob <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Código da biblioteca sob <a href="https://opensource.org/license/mit">MIT</a> · <a href="https://github.com/jnferretti/garuva-fish-3d/blob/main/peixes/CREDITOS.md">Créditos</a></p>
+</main><script type="module" src="./peixes/cena.js"></script>
+</html>
