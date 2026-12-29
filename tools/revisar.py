@@ -8,7 +8,7 @@ import tempfile
 
 root = Path(__file__).resolve().parents[1]
 allowed = re.compile(
-    r'(?:README\.md|\.gitignore|index\.html|package(?:-lock)?\.json|tools/revisar\.py|'
+    r'(?:LICENSE|\.github/workflows/ci\.yml|README\.md|\.gitignore|index\.html|package(?:-lock)?\.json|tools/revisar\.py|'
     r'peixes/(?:(?:CREDITOS|LICENCIAMENTO|LICENSING)\.md|LICENSE(?:-three\.txt)?|'
     r'colecao\.jpg|fontes\.sha256|mapas-aprovados\.json|(?:conferir_blender|verificar_mapas)\.py|'
     r'(?:cena|index|especies|guia|linha|materiais|umidade)\.js|(?:peixes|procedencia|qualidade)\.test\.mjs|'
@@ -34,7 +34,10 @@ with tempfile.TemporaryDirectory() as folder:
         if path.suffix=='.blend':
             data=subprocess.check_output(['zstd','-dqc',str(path)])
             path.with_suffix('.bin').write_bytes(data)
-        # Padrões binários verificados na malha e nos JPEGs regenerados.
+        # Falsos e-mails confirmados por reprodução. Os bytes de índices
+        # repetidos e os dois fragmentos em GLB são da malha de manjuba
+        # e peixe-rei. Os dois hashes seguintes são blocos JPEG de grande
+        # e lambari, também incorporados nos GLB e editáveis.
         # O certificado C2PA original contém o contato da autoridade emissora.
         for value in private.findall(data):
             tag=hashlib.sha256(value).hexdigest()[:16]

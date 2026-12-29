@@ -29,4 +29,4 @@ Cada chave identifica os JPEGs de cor, normal e ORM. A atribuição acima acompa
 
 As pranchas são sintéticas. Veja a [trilha de procedência](LICENCIAMENTO.md). Os guias da [FAO](https://www.fao.org/4/y4161e/y4161e49.pdf) e do [Ibama](https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2009-guia-de-recordes-peixes-de-agua-doce-2009-parte2.pdf) servem para consulta. Suas fotografias não integram os mapas.
 
-O [exportador GLB](gerador/glb.mjs) usa [MIT](LICENSE). Three.js é distribuído sob [MIT pelos autores de Three.js](LICENSE-three.txt).
+O [exportador GLB](https://github.com/jnferretti/garuva-fish-3d/blob/main/peixes/gerador/glb.mjs) usa [MIT](LICENSE). Three.js é distribuído sob [MIT pelos autores de Three.js](LICENSE-three.txt).

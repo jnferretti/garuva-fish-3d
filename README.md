@@ -50,3 +50,11 @@ A codificação JPEG pode variar entre versões. Antes de aceitar mapas diferent
 ## Licença
 
 Código próprio sob [MIT](peixes/LICENSE). Arte e textos próprios sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credite **Garuva 3D · Peixes de Garuva**, inclua a fonte e a licença e indique alterações. Preserve os [avisos aplicáveis](peixes/LICENSING.md).
+
+## Animação e memória
+
+Use `peixe.animarLinha(segundos, comprimentoEmCm)` para simular a tração da linha e `peixe.pontoLinha(vetor)` para obter o contato em coordenadas locais num `THREE.Vector3`. Use apenas um modo de animação por quadro. `descartar()` solta o esqueleto e o material da instância e a remove da cena. A biblioteca mantém geometrias e texturas compartilhadas em cache durante a vida da página.
+
+## Revisão de uma versão
+
+Antes de publicar, prepare apenas os arquivos da coleção no índice Git e rode `python3 tools/revisar.py` com Gitleaks, ExifTool e zstd instalados. Confira o histórico com `gitleaks git --redact=100 .`. A integração contínua repete instalação, testes e build em Node 24. Registre o commit de cada versão aprovada e agrupe alterações de binários por versão para evitar exportações repetidas no histórico.

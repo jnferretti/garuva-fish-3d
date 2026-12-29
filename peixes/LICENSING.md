@@ -4,7 +4,7 @@
 
 ## Código
 
-O código próprio da biblioteca, geradores, testes, scripts e demonstração usa a [licença MIT](LICENSE). Mantenha o aviso de copyright e o texto da licença em cópias ou partes substanciais. Ao redistribuir Three.js, inclua [seu aviso MIT](LICENSE-three.txt). O exportador compartilhado de aves é MIT, com o mesmo aviso de Garuva 3D.
+O código próprio da biblioteca, geradores, testes, scripts e demonstração usa a [licença MIT](LICENSE). Mantenha o aviso de copyright e o texto da licença em cópias ou partes substanciais. Ao redistribuir Three.js, inclua [seu aviso MIT](LICENSE-three.txt). O exportador GLB incluído é MIT, com o mesmo aviso de Garuva 3D.
 
 ## Arte e textos
 
